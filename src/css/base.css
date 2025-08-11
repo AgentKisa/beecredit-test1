@@ -1,0 +1,96 @@
+:root {
+    /* Токены (подставлю ваши фирменные при необходимости) */
+    --neutral-50: #FFFFFF;
+    /* color/neutral/50 */
+    --text-primary: #1B1B1B;
+    /* основной текст */
+    --amber-600: #FFB300;
+    /* color/amber/600 (уточните, если другой) */
+    --shadow-weak: rgba(0, 0, 0, 0.1);
+    --header-pad-x: 16px;
+    /* из Figma: padding X = 16 */
+    --header-pad-y: 8px;
+    /* из Figma: padding Y = 8 */
+    --bar-bg: rgba(255, 255, 255, 0.75);
+    /* из Figma: rgba(255,255,255,0.75) */
+    --bar-radius: 99px;
+    /* из Figma */
+    --bar-pad: 4px;
+    /* из Figma: 4px 4px 4px 12px */
+    --bar-pad-left: 12px;
+    --gap: 8px;
+    /* из Figma: gap 8px */
+    --menu-btn-w: 105px;
+    /* из Figma: 105×48 */
+    --menu-btn-h: 48px;
+    --menu-font-size: 14px;
+    /* Inspect показывает Inter 16/600, но визуально узкий — 14–16px. Оставил 14px; при необходимости поменяем на 16px */
+    --menu-line-height: 1.2;
+    /* 120% */
+    --focus-ring: 0 0 0 3px rgba(245, 158, 11, .35);
+    --neutral-75: #F7F9FC;
+    /* из Figma: rgba(247,249,252,1) */
+    --neutral-0: #FFFFFF;
+    /* было выше, дублируем на всякий */
+    --gray-600: #757575;
+    /* color/gray/600 */
+    --amber-700: #FFA000;
+    /* color/amber/700 */
+    --amber-800: #FF8F00;
+    /* color/amber/800 */
+    --color-gray-200: #EEE;
+    --color-gray-900: #212121;
+}
+
+/* Базовые стили */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+/* Reset styles */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
+p:last-child {
+    margin-bottom: 0;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+a {
+    color: currentColor;
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+    color: var(--text-primary);
+    background: #fff;
+}
